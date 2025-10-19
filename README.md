@@ -11,16 +11,6 @@ Hi 👋 This is a **learning/portfolio project** showcasing automation with **Je
 
 ---
 
-## Features
-
-### SauceDemo
-- User login scenarios: valid, invalid, locked-out  
-- Inventory & cart: random selection, item details, sorting, quantities  
-- Full successful order flow including checkout pages: personal info, summary validation, price checks, and order completion  
-- Logging of steps and results for clarity
-
----
-
 ## Setup
 
 ```bash
